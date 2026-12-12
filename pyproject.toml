@@ -71,6 +71,9 @@ exclude_lines = [
   "if TYPE_CHECKING:",
 ]
 
+[tool.hatch.build.targets.sdist]
+exclude = ["/.agents", "/.claude", "/.github"]
+
 [tool.hatch.build.targets.wheel]
 sources = ["src"]
 
